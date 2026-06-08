@@ -188,7 +188,7 @@ export default function IntegrationsSettings() {
         {!githubStatus?.connected ? (
           <>
             <p className="mb-4 text-sm text-neutral-500 dark:text-dark-900">
-              {t`Connect your GitHub account to import projects.`}
+              {t`Connect your GitHub account to auto-link PRs, commits, and branches to cards. Cards auto-close when linked PRs are merged.`}
             </p>
             <form
               onSubmit={handleSubmit(onSubmitGithubToken)}
